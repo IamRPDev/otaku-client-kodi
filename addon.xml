@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<addon id="plugin.video.otakuclient" name="Otaku Client" version="0.1.0" provider-name="TeamOtaku">
+  <requires><import addon="xbmc.python" version="3.0.0"/></requires>
+  <extension point="xbmc.python.pluginsource" library="resources/lib/addon.py"/>
+  <extension point="xbmc.addon.metadata">
+    <summary>Thin client for Otaku API</summary>
+    <platform>all</platform>
+  </extension>
+</addon>
